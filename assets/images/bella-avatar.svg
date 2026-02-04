@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fce7f3"/>
+      <stop offset="100%" style="stop-color:#fbcfe8"/>
+    </linearGradient>
+    <linearGradient id="hairGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fcd34d"/>
+      <stop offset="100%" style="stop-color:#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="eyeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#22d3ee"/>
+      <stop offset="100%" style="stop-color:#0891b2"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="600" fill="url(#bgGrad)"/>
+  
+  <!-- Decorative circles -->
+  <circle cx="100" cy="100" r="80" fill="#f472b6" opacity="0.1"/>
+  <circle cx="500" cy="500" r="120" fill="#a78bfa" opacity="0.1"/>
+  <circle cx="520" cy="80" r="60" fill="#22d3ee" opacity="0.1"/>
+  
+  <!-- Body/Shoulders -->
+  <ellipse cx="300" cy="580" rx="180" ry="120" fill="#fce7f3"/>
+  
+  <!-- Hair -->
+  <ellipse cx="300" cy="180" rx="130" ry="150" fill="url(#hairGrad)"/>
+  <ellipse cx="300" cy="150" rx="100" ry="80" fill="url(#hairGrad)"/>
+  
+  <!-- Face -->
+  <ellipse cx="300" cy="280" rx="90" ry="110" fill="#ffe4c4"/>
+  
+  <!-- Eyes -->
+  <ellipse cx="260" cy="270" rx="22" ry="14" fill="white"/>
+  <ellipse cx="340" cy="270" rx="22" ry="14" fill="white"/>
+  <circle cx="260" cy="270" r="10" fill="url(#eyeGrad)"/>
+  <circle cx="340" cy="270" r="10" fill="url(#eyeGrad)"/>
+  <circle cx="262" cy="268" r="4" fill="white"/>
+  <circle cx="342" cy="268" r="4" fill="white"/>
+  
+  <!-- Eyebrows -->
+  <path d="M240 250 Q260 245 280 250" stroke="#d97706" stroke-width="3" fill="none"/>
+  <path d="M320 250 Q340 245 360 250" stroke="#d97706" stroke-width="3" fill="none"/>
+  
+  <!-- Nose -->
+  <path d="M300 290 Q295 310 300 320" stroke="#fcd34d" stroke-width="2" fill="none"/>
+  
+  <!-- Lips/Smile -->
+  <path d="M275 350 Q300 370 325 350" stroke="#f472b6" stroke-width="3" fill="none"/>
+  <ellipse cx="300" cy="355" rx="20" ry="8" fill="#f9a8d4"/>
+  
+  <!-- Blush -->
+  <ellipse cx="240" cy="310" rx="20" ry="12" fill="#fda4af" opacity="0.5"/>
+  <ellipse cx="360" cy="310" rx="20" ry="12" fill="#fda4af" opacity="0.5"/>
+  
+  <!-- Necklace -->
+  <ellipse cx="300" cy="450" rx="50" ry="20" fill="none" stroke="#fcd34d" stroke-width="3"/>
+  <circle cx="300" cy="470" r="10" fill="#f59e0b"/>
+  
+  <!-- Sparkles -->
+  <text x="100" y="150" font-size="24" fill="#fcd34d">✨</text>
+  <text x="480" y="200" font-size="28" fill="#f472b6">✨</text>
+  <text x="120" y="450" font-size="20" fill="#22d3ee">✨</text>
+  <text x="460" y="400" font-size="24" fill="#a78bfa">✨</text>
+</svg>
